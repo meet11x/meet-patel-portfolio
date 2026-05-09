@@ -377,7 +377,24 @@
     font-size: 0.9rem;
     letter-spacing: 0.02em;
     transition: all 0.3s ease;
+    display: inline-flex;
     align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .btn-primary-nav {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #06B6D4, #0891B2);
+    color: #FFFFFF;
+    padding: 0.875rem 2rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    transition: all 0.3s ease;
+    align-items: center;
+    justify-content: center;
     gap: 0.5rem;
   }
 
@@ -389,10 +406,21 @@
     opacity: 0;
     transition: opacity 0.3s ease;
   }
+  .btn-primary-nav::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #22D3EE, #06B6D4);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
 
   .btn-primary:hover::before { opacity: 1; }
+  .btn-primary-nav:hover::before { opacity: 1; }
   .btn-primary:hover { box-shadow: 0 0 30px rgba(6, 182, 212, 0.4), 0 8px 20px rgba(0,0,0,0.3); transform: translateY(-2px); }
+  .btn-primary-nav:hover { box-shadow: 0 0 30px rgba(6, 182, 212, 0.4), 0 8px 20px rgba(0,0,0,0.3); transform: translateY(-2px); }
   .btn-primary > * { position: relative; z-index: 1; }
+  .btn-primary-nav > * { position: relative; z-index: 1; }
 
   .btn-ghost {
     position: relative;
