@@ -1,9 +1,8 @@
-import { imageHosts } from './image-hosts.config.mjs';
-
-/** @type {import('next').NextConfig} */
 const nextConfig = {
   productionBrowserSourceMaps: true,
   distDir: process.env.DIST_DIR || '.next',
+
+  trailingSlash: true,
 
   typescript: {
     ignoreBuildErrors: true,
@@ -18,4 +17,5 @@ const nextConfig = {
     minimumCacheTTL: 60,
   }
 };
+
 export default nextConfig;
