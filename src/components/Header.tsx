@@ -1,8 +1,8 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import Link from 'next/link';
 import AppLogo from '@/components/ui/AppLogo';
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
 
 const navLinks = [
   { label: 'About', href: '#about' },
@@ -36,11 +36,10 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-          scrolled
-            ? 'py-3 bg-[rgba(2,2,5,0.92)] backdrop-blur-xl border-b border-primary/10 shadow-[0_4px_30px_rgba(6,182,212,0.06)]'
-            : 'py-5 bg-transparent'
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
+          ? 'py-3 bg-[rgba(2,2,5,0.92)] backdrop-blur-xl border-b border-primary/10 shadow-[0_4px_30px_rgba(6,182,212,0.06)]'
+          : 'py-5 bg-transparent'
+          }`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
@@ -68,7 +67,7 @@ export default function Header() {
             >
               <span>Hire Me</span>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
               </svg>
             </a>
 
@@ -100,7 +99,7 @@ export default function Header() {
             aria-label="Close menu"
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M18 6L6 18M6 6l12 12"/>
+              <path d="M18 6L6 18M6 6l12 12" />
             </svg>
           </button>
         </div>
